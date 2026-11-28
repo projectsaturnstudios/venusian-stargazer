@@ -1,5 +1,8 @@
 # Update Log
 
+## 2026-11-28
+* **Version**: 0.11.1 in composer.json, with `venusian-voyager/*` at `^0.11.0` and `dev-main` aliased `0.11.x-dev`.
+
 ## 2026-11-27
 * **Fix**: [APOD](apod.md) — an `hdurl` that is one of the picture's renditions (`…/jcr:content/renditions/cq5dam.thumbnail.48.48.png`) is read as the picture itself: apod-basic gives the 48-pixel thumbnail in place of the full size on some days (2026-09-01, 09-15, 10-11, 11-03, 11-08).
 
